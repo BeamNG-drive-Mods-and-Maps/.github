@@ -14,7 +14,7 @@ Cars for [BeamNG.drive](https://www.beamng.com/), built from scratch. Each one h
 ## What to expect
 
 - **Factory versions follow the real trims.** Each entry in the vehicle selector is a version that was really sold, with its own equipment.
-- **Real aftermarket parts.** The Corolla, Mazda3, and Mazdaspeed3 have parts from real manufacturers, listed by brand, with part numbers where the maker publishes them.
+- **Real aftermarket parts.** All four cars have parts from real manufacturers, listed by brand, with part numbers where the maker publishes them.
 - **Mix what physically fits.** The parts menus are meant to rule out only what could not be bolted together, not what would be a bad idea.
 - **Damage with consequences.** Bumpers can tear off. Lose the coolant and the engine can overheat and blow its head gasket.
 - **Sources first, estimates where there are none.** Thermostat temperatures and pressure caps, for example, follow published figures for the car or a close relative. Some values, such as the exact point where a part fails, are rarely published and had to be estimated.
