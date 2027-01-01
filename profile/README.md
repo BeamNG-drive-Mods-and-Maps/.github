@@ -24,3 +24,7 @@ There are no public downloads here at the moment.
 ## Unofficial
 
 These are fan-made mods. They are not affiliated with or endorsed by BeamNG, Mazda, or Toyota. All trademarks belong to their owners.
+
+## Credit, license, and contact
+
+The mods are made by Trent Tanchin and released under the MIT license. Contact: [beamng@tanchin.org](mailto:beamng@tanchin.org).
